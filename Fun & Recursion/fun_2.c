@@ -4,7 +4,7 @@
 
 void Namaste();
 void Bonjour();
-
+        
 int main()
 {
 
