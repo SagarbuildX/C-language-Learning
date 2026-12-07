@@ -1,22 +1,16 @@
-// Print sum of first N natural no using fuunctions...
+// Find the sum of even and odd numbers seperately from 1 to N....
 #include<stdio.h>
-int sum(int n);     // function declaration
 int main()
 {
-    int a;
-    printf("Enter the value of N = ");
-    scanf("%d",&a);
-
-    sum(a);     //funuction calling
-    return 0;
-}
-
-int sum(int n)      //function defination
-{
-    int i,sum=0;
-    for(i=1;i<=n;i++)
+    int n,sum=0;
+    printf("Enter the number = ");
+    scanf("%d",&n);
+    for(int i=1;i<=n;i++)
     {
-        sum = sum+i;
+        
+        sum = sum * n+2
     }
-    printf("%d\n",sum);
+    printf("Sum = %d\n",sum);
+
+    return 0;
 }
