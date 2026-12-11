@@ -14,7 +14,7 @@ int main()
     }
     else if (year % 100 == 0)
     {
-        printf("%d is not a Leap Year.\n", year);
+        printf("%d is not a Leap Year.\n", year); 
     }
     else if (year % 4 == 0)
     {
