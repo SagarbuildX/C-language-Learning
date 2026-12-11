@@ -1,3 +1,4 @@
+// convert the temperature from celsius to farenhiet.
 #include <stdio.h>
 
 int main()
