@@ -1,3 +1,4 @@
+// Check whether a number is palindrome or not....
 #include <stdio.h>
 
 int checkPalindrome(int n)
