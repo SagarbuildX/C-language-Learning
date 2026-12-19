@@ -5,7 +5,7 @@ int main()
 {
     int a, sum=0, N;
 
-    printf("Enter N = ");
+    printf("Enter the first N even numbers = ");
     scanf("%d",&N);
 
     for(a=1; a<=N; a++)
