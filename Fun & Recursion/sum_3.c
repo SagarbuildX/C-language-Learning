@@ -8,7 +8,7 @@ int main()
     for(int i=1;i<=n;i++)
     {
         
-        sum = sum * n+2
+        sum = sum * n+2;
     }
     printf("Sum = %d\n",sum);
 
