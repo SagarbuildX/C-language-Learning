@@ -1,0 +1,33 @@
+// Write a programe of two diagonals of a matrix...
+
+#include<stdio.h>
+int main()
+{
+    int a[10][10];
+    int n,i,j;
+    int d1 = 0, d2 = 0;
+
+    printf("Enter order of square matrix = ");
+    scanf("%d",&n);
+
+    printf("Enter matrix elements = \n");
+
+    for(i=0;i<n;i++)
+
+    for(j=0;j<n;j++)
+
+    scanf("%d",&a[i][j]);
+
+    for (i=0;i<n;i++)
+    {
+        d1 += a[i][i];
+        d2 += a[i][n-1-i];
+
+    }
+
+    printf("Sum of main diagonal = %d\n",d1);
+    printf("Sum of other diagonal = %d\n",d2);
+
+
+    return 0;
+}
